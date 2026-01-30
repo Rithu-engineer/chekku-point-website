@@ -1,0 +1,30 @@
+        <button type="button" id="copyUpiBtn" style="width: auto; padding: 5px 10px; margin-left: 10px; font-size: 12px; background: #555; margin-top: 0;">Copy</button>
+      </p>
+      <img src="upi_qr.jpg" alt="UPI QR Code" style="max-width: 100%; width: 200px; border-radius: 8px; border: 1px solid #ccc;">
+      <p style="font-size: 14px; color: #555; margin-top: 5px;">Scan screenshot to pay</p>
+      <input type="file" id="paymentScreenshot" accept="image/*" style="margin-top: 10px;">
+      <p style="font-size: 12px; color: #d32f2f;">* Screenshot required for UPI</p>
+    </div>
+
+    <h3>Total: ₹<span id="total">0</span></h3>
+
+    <button type="submit">Place Order</button>
+    <button type="button" onclick="window.location.href='tel:+919876543210'" style="background-color: #0288d1; margin-top: 10px;">📞 Call Support</button>
+  </form>
+
+  <p id="message"></p>
+</div>
+
+<!-- 🎉 Thank You Modal -->
+<div id="thankYouModal" class="modal">
+  <div class="modal-content">
+    <span class="close-btn">&times;</span>
+    <h2>Thank You!</h2>
+    <p>Your order has been placed successfully.</p>
+    <button id="closeModalBtn">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
