@@ -1,4 +1,6 @@
+// Make sure this is NOT the placeholder text before deploying!
 const scriptURL = "https://script.google.com/macros/s/AKfycbxlg1Kb-327eRkvzCoaJqZLjAuuvJqbtj-5Dvq1Voj_GF0oZsi7XhY5XEpemwwaz2Fl/exec";
+
 const totalSpan = document.getElementById("total");
 const submitButton = document.querySelector("button[type='submit']");
 
